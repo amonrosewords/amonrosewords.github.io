@@ -13,7 +13,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/spectral-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=6">
+<link rel="stylesheet" href="assets/site.css?v=7">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -34,14 +34,22 @@
 <p>Every book and video says how it was made. The words are mine unless the book says otherwise.</p>
 </div>
 <h2 class="h">Contact</h2>
-<p class="contact"><a href="mailto:amonrosewords@gmail.com">amonrosewords@gmail.com</a></p>
+<div class="contact" id="contact"><span class="addr">amonrosewords@gmail.com</span><button type="button" class="btn copy" data-copy="amonrosewords@gmail.com">Copy address</button></div>
+<p class="small">Paste it into your own email, or <a href="mailto:amonrosewords@gmail.com">open your email app</a>.</p>
+<script>
+document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click',function(){
+  var t=b.getAttribute('data-copy'),done=function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy address'},2000)};
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){sel()})}else{sel()}
+  function sel(){var r=document.createRange();r.selectNodeContents(b.previousElementSibling);var w=getSelection();w.removeAllRanges();w.addRange(r);b.textContent='Selected: press Ctrl+C'}
+})});
+</script>
 <p class="soft">For review copies and permissions.</p>
 </section>
 
 </main>
 <footer class="foot"><div class="wrap">
 <p class="foot-made">Words by A. Monrose, a writer in Toronto. Paintings and illustrations drawn in code by Claude, an AI model made by Anthropic, under his direction. Music made with Suno. Every book and video says how it was made.</p>
-<p class="foot-links"><a href="mailto:amonrosewords@gmail.com">amonrosewords@gmail.com</a><a href="https://youtube.com/@amonrosewords">YouTube</a><a href="https://open.spotify.com/artist/7GsoxNeCsq8eKNHsFLAyT1">Spotify</a><a href="https://amonrosewords.github.io/language-of-constraints/">The Language of Constraints</a></p>
+<p class="foot-links"><span class="addr">amonrosewords@gmail.com</span><a href="about.html#contact">Contact</a><a href="https://youtube.com/@amonrosewords">YouTube</a><a href="https://open.spotify.com/artist/7GsoxNeCsq8eKNHsFLAyT1">Spotify</a><a href="https://amonrosewords.github.io/language-of-constraints/">The Language of Constraints</a></p>
 <p class="foot-c">© 2026 A. Monrose</p>
 </div></footer>
 </body>
