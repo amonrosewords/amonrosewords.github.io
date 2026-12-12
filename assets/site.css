@@ -220,3 +220,11 @@ details .essay{padding-bottom:8px;color:var(--soft)}
 .foot-links .addr{font-size:14px;color:var(--soft)}
 .copy{background:transparent;cursor:pointer}
 #contact{scroll-margin-top:90px}
+.lightlink{margin:22px 0 0}
+.lightpage h1 em{color:var(--gold)}
+.saying{font-size:clamp(21px,2.4vw,26px);line-height:1.5;font-style:italic;color:var(--ink);border-left:3px solid var(--gold);padding:6px 0 6px 22px;margin:8px 0 26px;max-width:none}
+.saying b{font-weight:400;font-style:normal;color:var(--gold);text-shadow:0 0 18px rgba(233,182,92,.3)}
+.lparts{margin-top:40px}
+.ls{margin:0 0 26px}
+.ls h2{font-weight:400;font-size:23px;margin:0 0 6px;line-height:1.25}
+.ls p{margin:0;color:var(--soft)}
